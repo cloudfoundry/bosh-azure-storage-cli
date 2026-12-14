@@ -8,6 +8,7 @@ workspace_dir="$( cd "${release_dir}" && cd .. && pwd )"
 go_bin=$(go env GOPATH)
 export PATH=${go_bin}/bin:${PATH}
 export CGO_ENABLED=0
+export GOARCH="${GOARCH:-amd64}"
 
 # inputs
 semver_dir="${workspace_dir}/version-semver"
@@ -17,7 +18,7 @@ output_dir=${workspace_dir}/out
 
 semver="$(cat "${semver_dir}/number")"
 
-binname="azure-storage-cli-${semver}-${GOOS}-amd64"
+binname="azure-storage-cli-${semver}-${GOOS}-${GOARCH}"
 if [ "${GOOS}" = "windows" ]; then
 	binname="${binname}.exe"
 fi
