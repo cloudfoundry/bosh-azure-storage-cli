@@ -9,3 +9,4 @@ run:
   path: bosh-azure-storage-cli/ci/scripts/build.sh
 params:
   GOOS: linux
+  GOARCH: amd64
