@@ -6,8 +6,8 @@ require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
 	github.com/Azure/azure-sdk-for-go/sdk/storage/azblob v1.8.4
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.14.0
-	github.com/onsi/ginkgo/v2 v2.40.3
-	github.com/onsi/gomega v1.47.5
+	github.com/onsi/ginkgo/v2 v2.41.2
+	github.com/onsi/gomega v1.47.8
 )
 
 require (
@@ -21,7 +21,7 @@ require (
 	github.com/goccy/go-json v0.12.0 // indirect
 	github.com/google/flatbuffers v26.12.11+incompatible // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f // indirect
 	github.com/klauspost/compress v1.21.0 // indirect
 	github.com/pierrec/lz4/v4 v4.2.0 // indirect
 	github.com/zeebo/xxh3 v1.2.1 // indirect
